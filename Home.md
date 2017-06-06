@@ -1,3 +1,6 @@
 Welcome to the Scripting-Lab2 wiki!
 
 # We the following members are responsible for this assignment: Hoang, Richard, Yuxuan, Sicheng, & Phillip
+
+
+* Github setup: when run, the github script will pull down the user's repository, set their username in that repository using .local and set their email in that repository using .local
