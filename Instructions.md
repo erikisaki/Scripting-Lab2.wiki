@@ -1,6 +1,6 @@
-![Wikipedia](https://www.wikipedia.org/)
+![Wikipedia](https://www.wikipedia.org/portal/wikipedia.org/assets/img/Wikipedia-logo-v2.png)
 
-# The Instructions for writing a wiki page describing how to use the script that links to [Github](www.github.com) and links to your wiki within Github.
+### Wiki page describing how to use the script that links to [Github](www.github.com) and links to your wiki within Github.
 
 
 * Where am I 
