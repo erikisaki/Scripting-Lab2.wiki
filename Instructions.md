@@ -1,6 +1,6 @@
 ![Wikipedia](https://www.wikipedia.org/portal/wikipedia.org/assets/img/Wikipedia-logo-v2.png)
 
-### Wiki page describing how to use the script that links to [Github](www.github.com) and links to your wiki within Github.
+### Wiki page describing how to use the script that links to [Github](https://github.com) and links to your wiki within Github.
 
 
 * Github setup: when run, the github script will pull down the user's repository, set their username in that repository using .local and set their email in that repository using .local
