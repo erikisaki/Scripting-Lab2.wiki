@@ -2,7 +2,7 @@ Welcome to the Scripting-Lab2 wiki!
 
 # We the following members are responsible for this assignment: Hoang, Richard, Yuxuan, Sicheng, & Phillip
 
-
+[Website that shows the command for pulling the repository from Github](https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository)
 
 * Where am I and what is going on?: Write a script that will print your (the user's) location, username, uid, sudo privileges, and a list of all processes the user is running.
 
