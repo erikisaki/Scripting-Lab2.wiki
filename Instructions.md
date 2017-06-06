@@ -2,6 +2,8 @@
 
 ### Wiki page describing how to use the script that links to [Github](www.github.com) and links to your wiki within Github.
 
+https://github.com/erikisaki/Scripting-Lab2/blob/master/script.txt
+
 * Github setup: when run, the github script will pull down the user's repository, set their username in that repository using .local and set their email in that repository using .local
 
 * When completed the following information will be available:
